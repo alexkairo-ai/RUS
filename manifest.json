@@ -1,0 +1,24 @@
+{
+  "name": "Нажми на кнопку",
+  "short_name": "Нажми",
+  "description": "Простая игра с кнопкой на чёрном фоне",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#000000",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' fill='%23000000'/%3E%3Ccircle cx='96' cy='96' r='80' fill='%23333'/%3E%3Ctext x='96' y='120' font-size='90' fill='white' text-anchor='middle' font-family='monospace'%3E👆%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' fill='%23000000'/%3E%3Ccircle cx='256' cy='256' r='220' fill='%23333'/%3E%3Ctext x='256' y='320' font-size='240' fill='white' text-anchor='middle' font-family='monospace'%3E👆%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
